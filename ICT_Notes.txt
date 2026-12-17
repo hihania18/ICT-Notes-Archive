@@ -1,3 +1,8 @@
 Cyber Security: Cyber security is the practice of protecting computers, networks, and data from online attacks.
+Everyday Example: Using a strong password and two-step verification helps protect an email account from unauthorized access.
+
 Identity Theft: Identity theft happens when someone uses another person’s personal information without their permission.
+Everyday Example: Someone using another person’s stolen bank-card details to buy items online is committing identity theft.
+
 Malware: Malware is harmful software designed to damage a computer, steal information, or disrupt its normal operation.
+Everyday Example: A fake email attachment that installs a virus when opened is an example of malware.
