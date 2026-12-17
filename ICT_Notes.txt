@@ -1,0 +1,3 @@
+Cyber Security: Cyber security is the practice of protecting computers, networks, and data from online attacks.
+Identity Theft: Identity theft happens when someone uses another person’s personal information without their permission.
+Malware: Malware is harmful software designed to damage a computer, steal information, or disrupt its normal operation.
